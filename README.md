@@ -1,0 +1,125 @@
+# Sikai Wang — Proof of Work
+
+Public proof page for remote junior software engineering, AI-agent/automation, and AI-evaluation work.
+
+**Contact:** wangdada8208@outlook.com  
+**GitHub:** https://github.com/wangdada8208  
+**Location:** Kaifeng, Henan, China  
+**Education:** B.Eng. in Network Engineering, Henan University, Sep 2024–Jun 2028 (in progress)  
+**Availability:** 20+ hours/week for remote part-time, contract, project-based, or paid-trial work
+
+> Everything below links to original repositories or live systems. No forked repositories are presented as my own work. Numbers are only included where they can be checked.
+
+## Best proof in 60 seconds
+
+| Evidence | Why it matters |
+|---|---|
+| **FinHot live production demo** — https://finhot.wangdada8208.xyz/en | A running finance-intelligence web product that I customized, deployed, and operate. It includes multi-source ingestion, finance taxonomy, event clustering, scoring, bilingual content, and agent-facing access. |
+| **finhot-mcp** — https://github.com/wangdada8208/finhot-mcp | Original public MCP server and REST/API distribution layer for FinHot. Accepted into three upstream/public registries through merged pull requests listed below. |
+| **codex-cua-jev** — https://github.com/wangdada8208/codex-cua-jev | Original public JavaScript agent-runtime bridge with **23 GitHub stars as of 2026-12-13**. It connects the native macOS Computer Use runtime to AI agents without login, guided by a TypeSafe Jev model. |
+| **multi-agent-project-room** — https://github.com/wangdada8208/multi-agent-project-room | Original public multi-user, multi-agent collaborative development workspace. The backend is primarily Python; the frontend uses React/Vite/TypeScript. |
+| **ByteDance and Xiaohongshu/RED AI evaluation work** | Project-based AI data annotation, rubric grading, content-quality evaluation, and model-output review. This is industry evaluation experience, not a claimed full-time engineering job. |
+
+## 1. AI agents and automation
+
+### codex-cua-jev — agent-runtime bridge
+
+Repository: https://github.com/wangdada8208/codex-cua-jev
+
+- Original public JavaScript project.
+- 23 GitHub stars as of 2026-12-13.
+- Bridges Codex native macOS Computer Use runtime to AI agents without login.
+- Shows practical work with agent runtimes, tool boundaries, and automation safety.
+
+### multi-agent-project-room — collaborative agent workspace
+
+Repository: https://github.com/wangdada8208/multi-agent-project-room
+
+- Original public project.
+- Multiplayer, multi-agent collaborative development space.
+- Python backend with a React/Vite/TypeScript frontend.
+- Includes agent coordination surfaces and explicit human approval boundaries.
+
+### wangdada-agent — lightweight agent API
+
+Repository: https://github.com/wangdada8208/wangdada-agent
+
+- Original public JavaScript project.
+- Lightweight agent API and R2-backed file service.
+- Shows API design, file handling, and deployment-oriented automation work.
+
+## 2. Junior full-stack engineering
+
+### FinHot — live production web system
+
+Live demo: https://finhot.wangdada8208.xyz/en  
+MCP repository: https://github.com/wangdada8208/finhot-mcp
+
+![FinHot production screenshot](finhot-screenshot.png)
+
+FinHot is a finance hotlist and market-intelligence product customized from the open-source AIHOT engine. I deployed and operate the live service. The system uses Node.js, PostgreSQL, and Docker-oriented deployment practices, with:
+
+- multi-source financial-news ingestion;
+- finance-specific taxonomy and topic organization;
+- event clustering across repeated reports;
+- dual 0–100 scoring for relevance/quality;
+- bilingual Chinese/English reading surfaces;
+- compliance-oriented editorial constraints;
+- MCP, REST, `llms.txt`, and RSS access for agents and scripts.
+
+```mermaid
+flowchart LR
+    A[Finance sources] --> B[Ingestion and normalization]
+    B --> C[PostgreSQL]
+    C --> D[Event clustering and scoring]
+    D --> E[FinHot web product]
+    D --> F[REST API and RSS]
+    D --> G[finhot-mcp server]
+    G --> H[AI agents and MCP clients]
+    E --> I[Human readers]
+```
+
+### Upstream merged pull requests for FinHot distribution
+
+These are public merged pull requests authored by `wangdada8208`:
+
+1. Raycast Extensions — **Add FinHot MCP server to the registry**  
+   https://github.com/raycast/extensions/pull/34240
+2. AI4Finance Foundation / Awesome_AI4Finance — **Add FinHot to Data Sources**  
+   https://github.com/AI4Finance-Foundation/Awesome_AI4Finance/pull/84
+3. awesome-china-mcp — **docs(finance-data): add FinHot MCP**  
+   https://github.com/zackchewa/awesome-china-mcp/pull/27
+
+## 3. QA, evaluation, and AI-output review
+
+### Industry evaluation experience
+
+- ByteDance: AI data annotation, content-quality evaluation, rubric grading, and model-output review.
+- Xiaohongshu/RED: AI data annotation, content-quality evaluation, rubric grading, and model-output review.
+- Worked with instruction following, factual grounding, hallucination detection, naturalness, content quality, and structured rationales.
+
+### Evaluation-adjacent engineering proof
+
+- FinHot production quality pipeline: source selection, taxonomy, clustering, scoring, and editorial constraints.
+- `financial-report-pro`: https://github.com/wangdada8208/financial-report-pro — original Python Codex skill for investment-risk-focused financial-report analysis.
+- `finhot-mcp`: public machine-readable distribution layer with agent-facing access patterns.
+
+## What I can do in a small paid trial
+
+I am especially useful for scoped, verifiable work such as:
+
+- build or repair a Python/TypeScript API integration;
+- create a small evaluation harness or test set for LLM outputs;
+- turn a repetitive workflow into a documented automation;
+- implement a junior full-stack issue end to end with tests and a clear pull request;
+- review agent-generated code or model outputs against a strict rubric;
+- create reproducible terminal/software-engineering tasks with verification scripts.
+
+A good first milestone is small and measurable: agree the acceptance criteria, I deliver the first scoped task, then the team decides whether to continue.
+
+## Verification notes
+
+- GitHub account: https://github.com/wangdada8208
+- FinHot live demo checked publicly accessible on 2026-12-13.
+- `codex-cua-jev` star count checked through GitHub on 2026-12-13.
+- This page intentionally omits private phone number, date of birth, secrets, tokens, cookies, and private-repository details.
