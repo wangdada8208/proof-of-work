@@ -14,9 +14,11 @@ Public proof page for remote junior software engineering, AI-agent/automation, a
 
 | Evidence | Why it matters |
 |---|---|
+| **Linedesk PR #297** — https://github.com/linedesk/linedesk/pull/297 | External open-source bug fix + perf review turnaround (`OPEN` / `MERGEABLE`, 5/5 active CI checks green on `25fb12f`). Replaced quadratic regex HTML-comment stripping with a linear `indexOf` scan (**1.138 ms** median on `'<!--'.repeat(50_000)` vs ~3s before), added regression test, 33/33 mail tests passing. |
+| **Sample benchmark task (`csv-order-reconcile`)** — [examples/terminal-bench-csv-dedup](examples/terminal-bench-csv-dedup/README.md) | Self-contained, Python stdlib-only task design sample with realistic CSV edge cases (BOM, quoted commas, float drift, duplicates, orphan/over-refunds), buggy starter script, reference solution, and automated verifier (`verify.py`). |
 | **FinHot live production demo** — https://finhot.wangdada8208.xyz/en | A running finance-intelligence web product that I customized, deployed, and operate. It includes multi-source ingestion, finance taxonomy, event clustering, scoring, bilingual content, and agent-facing access. |
 | **finhot-mcp** — https://github.com/wangdada8208/finhot-mcp | Original public MCP server and REST/API distribution layer for FinHot. Accepted into three upstream/public registries through merged pull requests listed below. |
-| **codex-cua-jev** — https://github.com/wangdada8208/codex-cua-jev | Original public JavaScript agent-runtime bridge with **23 GitHub stars as of 2026-12-13**. It connects the native macOS Computer Use runtime to AI agents without login, guided by a TypeSafe Jev model. |
+| **codex-cua-jev** — https://github.com/wangdada8208/codex-cua-jev | Original public JavaScript agent-runtime bridge with **23 GitHub stars as of 2026-12-20**. It connects the native macOS Computer Use runtime to AI agents without login, guided by a TypeSafe Jev model. |
 | **multi-agent-project-room** — https://github.com/wangdada8208/multi-agent-project-room | Original public multi-user, multi-agent collaborative development workspace. The backend is primarily Python; the frontend uses React/Vite/TypeScript. |
 | **ByteDance and Xiaohongshu/RED AI evaluation work** | Project-based AI data annotation, rubric grading, content-quality evaluation, and model-output review. This is industry evaluation experience, not a claimed full-time engineering job. |
 
@@ -103,6 +105,11 @@ These are public merged pull requests authored by `wangdada8208`:
 - FinHot production quality pipeline: source selection, taxonomy, clustering, scoring, and editorial constraints.
 - `financial-report-pro`: https://github.com/wangdada8208/financial-report-pro — original Python Codex skill for investment-risk-focused financial-report analysis.
 - `finhot-mcp`: public machine-readable distribution layer with agent-facing access patterns.
+- [`examples/terminal-bench-csv-dedup`](examples/terminal-bench-csv-dedup/README.md): self-contained Python stdlib benchmark task with failing starter script, passing reference solution, and automated verifier (`verify.py`).
+
+### Open-source code & review turnaround
+
+- **linedesk/linedesk PR #297** (`OPEN` / `MERGEABLE`, 5/5 active CI checks green as of 2026-12-20): https://github.com/linedesk/linedesk/pull/297 — decoded HTML entities in `htmlToText` and addressed maintainer review feedback by replacing quadratic regex comment stripping with a linear `indexOf` scan (`1.138 ms` median on `'<!--'.repeat(50_000)`), adding a hostile-input performance test.
 
 ## What I can do in a small paid trial
 
@@ -120,6 +127,7 @@ A good first milestone is small and measurable: agree the acceptance criteria, I
 ## Verification notes
 
 - GitHub account: https://github.com/wangdada8208
-- FinHot live demo checked publicly accessible on 2026-12-13.
-- `codex-cua-jev` star count checked through GitHub on 2026-12-13.
+- FinHot live demo checked publicly accessible on 2026-12-20.
+- `codex-cua-jev` star count (23) and Linedesk PR #297 CI status (5/5 active checks passing, `OPEN` / `MERGEABLE`) checked through GitHub on 2026-12-20.
+- Sample benchmark task verified locally on 2026-12-20 (`verify.py starter/reconcile.py` exits 1; `verify.py solution/reconcile.py` exits 0).
 - This page intentionally omits private phone number, date of birth, secrets, tokens, cookies, and private-repository details.
