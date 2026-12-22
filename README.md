@@ -14,6 +14,7 @@ Public proof page for remote junior software engineering, AI-agent/automation, a
 
 | Evidence | Why it matters |
 |---|---|
+| **Dreamshift PR #5851 (`MERGED`)** — https://github.com/dreamshiftdev/dreamshift/pull/5851 | External open-source bug fix **approved and merged into `master`** on 2026-12-21 (closes #5745). Updated MCP connector catalog classification (`kit/lib/manifest.mjs`) to classify by title, server name, and verified `publisher.domain` before description, adding support-desk/incident keywords and 7 regression assertions (30/30 kit tests + 17/17 server catalog tests passing). |
 | **Linedesk PR #297** — https://github.com/linedesk/linedesk/pull/297 | External open-source bug fix + perf review turnaround (`OPEN` / `MERGEABLE`, 5/5 active CI checks green on `25fb12f`). Replaced quadratic regex HTML-comment stripping with a linear `indexOf` scan (**1.138 ms** median on `'<!--'.repeat(50_000)` vs ~3s before), added regression test, 33/33 mail tests passing. |
 | **Sample benchmark task (`csv-order-reconcile`)** — [examples/terminal-bench-csv-dedup](examples/terminal-bench-csv-dedup/README.md) | Self-contained, Python stdlib-only task design sample with realistic CSV edge cases (BOM, quoted commas, float drift, duplicates, orphan/over-refunds), buggy starter script, reference solution, and automated verifier (`verify.py`). |
 | **FinHot live production demo** — https://finhot.wangdada8208.xyz/en | A running finance-intelligence web product that I customized, deployed, and operate. It includes multi-source ingestion, finance taxonomy, event clustering, scoring, bilingual content, and agent-facing access. |
@@ -29,7 +30,7 @@ Public proof page for remote junior software engineering, AI-agent/automation, a
 Repository: https://github.com/wangdada8208/codex-cua-jev
 
 - Original public JavaScript project.
-- 23 GitHub stars as of 2026-12-13.
+- 23 GitHub stars as of 2026-12-22.
 - Bridges Codex native macOS Computer Use runtime to AI agents without login.
 - Shows practical work with agent runtimes, tool boundaries, and automation safety.
 
@@ -109,7 +110,8 @@ These are public merged pull requests authored by `wangdada8208`:
 
 ### Open-source code & review turnaround
 
-- **linedesk/linedesk PR #297** (`OPEN` / `MERGEABLE`, 5/5 active CI checks green as of 2026-12-20): https://github.com/linedesk/linedesk/pull/297 — decoded HTML entities in `htmlToText` and addressed maintainer review feedback by replacing quadratic regex comment stripping with a linear `indexOf` scan (`1.138 ms` median on `'<!--'.repeat(50_000)`), adding a hostile-input performance test.
+- **dreamshiftdev/dreamshift PR #5851** (**`MERGED`** into `master` on 2026-12-21): https://github.com/dreamshiftdev/dreamshift/pull/5851 — fixed MCP connector registry misclassification (#5745) by checking title, server name, and verified `publisher.domain` (reusing `publisherOf`, excluding `io.github.*`) before falling back to description, adding 7 regression assertions; approved in maintainer review and merged via merge queue (30/30 kit tests + 17/17 `server/connectorcatalog.test.ts` passing).
+- **linedesk/linedesk PR #297** (`OPEN` / `MERGEABLE` / `CLEAN`, 5/5 active CI checks green as of 2026-12-22): https://github.com/linedesk/linedesk/pull/297 — decoded HTML entities in `htmlToText` and addressed maintainer review feedback by replacing quadratic regex comment stripping with a linear `indexOf` scan (`1.138 ms` median on `'<!--'.repeat(50_000)`), adding a hostile-input performance test.
 
 ## What I can do in a small paid trial
 
@@ -127,7 +129,7 @@ A good first milestone is small and measurable: agree the acceptance criteria, I
 ## Verification notes
 
 - GitHub account: https://github.com/wangdada8208
-- FinHot live demo checked publicly accessible on 2026-12-20.
-- `codex-cua-jev` star count (23) and Linedesk PR #297 CI status (5/5 active checks passing, `OPEN` / `MERGEABLE`) checked through GitHub on 2026-12-20.
+- FinHot live demo checked publicly accessible on 2026-12-22.
+- `dreamshiftdev/dreamshift#5851` (`MERGED` at `2026-12-21T08:24:30Z`), `codex-cua-jev` star count (23), and Linedesk PR #297 CI status (5/5 active checks passing, `OPEN` / `MERGEABLE` / `CLEAN`) checked through GitHub on 2026-12-22.
 - Sample benchmark task verified locally on 2026-12-20 (`verify.py starter/reconcile.py` exits 1; `verify.py solution/reconcile.py` exits 0).
 - This page intentionally omits private phone number, date of birth, secrets, tokens, cookies, and private-repository details.
